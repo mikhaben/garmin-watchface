@@ -1,0 +1,14 @@
+info face="BarlowCondensed-Black" size=121 bold=0 italic=0 smooth=0 spacing=2,2
+common lineHeight=87 base=86 scaleW=565 scaleH=91 pages=1
+page id=0 file="digits.png"
+chars count=10
+char id=48 x=2 y=2 width=56 height=87 xoffset=2 yoffset=0 xadvance=60 page=0
+char id=49 x=60 y=2 width=37 height=85 xoffset=11 yoffset=1 xadvance=60 page=0
+char id=50 x=99 y=2 width=56 height=86 xoffset=2 yoffset=0 xadvance=60 page=0
+char id=51 x=157 y=2 width=55 height=86 xoffset=2 yoffset=1 xadvance=60 page=0
+char id=52 x=214 y=2 width=64 height=85 xoffset=-2 yoffset=1 xadvance=60 page=0
+char id=53 x=280 y=2 width=56 height=86 xoffset=2 yoffset=1 xadvance=60 page=0
+char id=54 x=338 y=2 width=56 height=87 xoffset=2 yoffset=0 xadvance=60 page=0
+char id=55 x=396 y=2 width=53 height=85 xoffset=3 yoffset=1 xadvance=60 page=0
+char id=56 x=451 y=2 width=55 height=87 xoffset=2 yoffset=0 xadvance=60 page=0
+char id=57 x=508 y=2 width=55 height=87 xoffset=2 yoffset=0 xadvance=60 page=0

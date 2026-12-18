@@ -1,0 +1,30 @@
+# Connect IQ build output
+bin/
+gen/
+*.prg
+*.prg.debug.xml
+*.iq
+*-settings.json
+!faces/*/settings.json
+
+# Signing keys never belong in the repo
+*.der
+*.pem
+
+# Python tooling
+__pycache__/
+.venv/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Agent harness state
+.claude/worktrees/
+.claude/settings.local.json
+
+# Maintainer documents kept outside the public repository
+/docs/plans
+/docs/proof

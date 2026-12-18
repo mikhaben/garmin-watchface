@@ -1,0 +1,16 @@
+<resources>
+    <strings>
+        <string id="AppName">Poster</string>
+        <string id="Settings">Poster</string>
+        <string id="Colour">Colour</string>
+        <string id="Mode">Mode</string>
+        <string id="ModeLight">Light</string>
+        <string id="ModeDark">Dark</string>
+        <string id="ModeAuto">Auto: dark AM</string>
+        <string id="Date">Date</string>
+        <string id="AmPm">AM/PM</string>
+        <string id="Weekday">FRI 6</string>
+        <string id="Month">6 NOV</string>
+        <string id="Both">FRI + 6 NOV</string>
+    </strings>
+</resources>
